@@ -1,0 +1,8 @@
+{
+  "name": "ACM Grass Cutting & Rubbish Removals",
+  "description": "Bold, mobile-first website for a Belfast gardening and waste removal service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
